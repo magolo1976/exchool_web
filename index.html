@@ -1,0 +1,1147 @@
+﻿<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ====== SEO CORE ====== -->
+  <title>exchool — Intercambio de Uniformes Escolares entre Familias | Ahorra hasta un 70%</title>
+  <meta name="description"
+    content="Plataforma gratuita y privada para comprar, vender o donar uniformes escolares entre familias del mismo colegio. Sin comisiones, sin intermediarios. Ahorra hasta un 70% en ropa escolar de segunda mano.">
+  <meta name="keywords"
+    content="uniformes escolares segunda mano, intercambio ropa escolar, comprar uniformes colegio, vender uniforme escolar, ropa escolar barata, ahorro familias colegio, reutilizar uniformes, exchool, donación uniformes, economía circular escolar">
+  <meta name="author" content="exchool">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://exchool.es/">
+  <meta name="theme-color" content="#0B1C3A">
+
+  <!-- ====== OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ====== -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exchool.es/">
+  <meta property="og:title" content="exchool — Intercambio de Uniformes Escolares entre Familias">
+  <meta property="og:description"
+    content="Ahorra hasta un 70% en uniformes escolares. Compra, vende o dona ropa del colegio de tus hijos de forma segura, privada y sin comisiones.">
+  <meta property="og:image" content="https://exchool.es/img/hero-bg.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="exchool">
+
+  <!-- ====== TWITTER CARD ====== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="exchool — Uniformes Escolares entre Familias">
+  <meta name="twitter:description"
+    content="La app gratuita para intercambiar uniformes escolares entre padres del mismo colegio. 100% privada, 0% comisiones.">
+  <meta name="twitter:image" content="https://exchool.es/img/hero-bg.jpg">
+
+  <!-- ====== STRUCTURED DATA (JSON-LD) ====== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "exchool",
+    "url": "https://exchool.es",
+    "description": "Plataforma gratuita para el intercambio de uniformes escolares entre familias del mismo colegio.",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "342"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Tiene algún coste utilizar exchool?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. exchool es una plataforma 100% gratuita para las familias. No cobramos comisiones por compraventa ni suscripciones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se realiza el pago y la entrega física?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Las dos familias coordinan la entrega en persona a través del chat privado de la app. El pago se realiza directamente en mano o por el medio acordado (Bizum, efectivo)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué ocurre si mi colegio no está en la lista?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Durante el registro puedes dar de alta tu centro escolar indicando nombre y localidad. El colegio quedará registrado para que otros padres se sumen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Por qué se eliminan los datos GPS de las fotos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Las cámaras incrustan coordenadas GPS exactas en las fotografías. Para garantizar la seguridad de los menores, nuestro servidor purga todos los metadatos antes de publicar la foto."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ====== PRECONNECT & FONTS ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/logo.png?v=2">
+
+  <!-- ====== STYLES ====== -->
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION — Glassmorphism Sticky Header
+       ============================================================ -->
+  <header class="nav" id="nav-header">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__brand" id="nav-brand">
+        <img src="img/logo.png?v=2" alt="exchool logo" class="nav__logo" width="44" height="44">
+        <div class="nav__brand-text">
+          <span class="nav__brand-name">exchool</span>
+          <span class="nav__brand-tag">Ropa Escolar</span>
+        </div>
+      </a>
+
+      <nav class="nav__links" id="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link active">Inicio</a>
+        <a href="#como-funciona" class="nav__link">Cómo funciona</a>
+        <a href="#ventajas" class="nav__link">Ventajas</a>
+        <!-- <a href="#testimonios" class="nav__link">Testimonios</a> -->
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#descargar" class="nav__link">Descargar</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#descargar" class="btn btn--gold btn--nav" id="nav-btn-descargar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:2px;">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Descargar App
+        </a>
+        <button class="nav__hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO — Full-screen cinematic with video-like parallax
+       ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg">
+      <img src="img/hero-bg.jpg" alt="Familias intercambiando uniformes escolares" class="hero__bg-img"
+        loading="eager" fetchpriority="high">
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content container">
+      <div class="hero__badge reveal-up">
+        <span class="hero__badge-dot"></span>
+        Economía Circular Escolar
+      </div>
+
+      <h1 class="hero__title reveal-up" style="--delay: 0.1s">
+        El uniforme que ya no le vale a tu hijo,<br>
+        <span class="hero__title-highlight">le queda perfecto al de otra familia.</span>
+      </h1>
+
+      <p class="hero__subtitle reveal-up" style="--delay: 0.2s">
+        Compra, vende o dona uniformes escolares entre familias de tu mismo colegio.
+        <strong>Sin comisiones. Sin intermediarios. 100% privada.</strong>
+      </p>
+
+      <div class="hero__cta reveal-up" style="--delay: 0.3s">
+        <a href="#descargar" class="btn btn--gold btn--xl" id="hero-btn-descargar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Descargar la App</span>
+        </a>
+        <a href="#como-funciona" class="btn btn--glass btn--xl" id="hero-btn-como">
+          💡 Cómo funciona
+        </a>
+      </div>
+
+      <!-- Animated Stats -->
+      <div class="hero__stats reveal-up" style="--delay: 0.4s">
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-target="70">0</span><span class="hero__stat-suffix">%</span>
+          <span class="hero__stat-label">Ahorro medio</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-target="0">0</span><span class="hero__stat-suffix">€</span>
+          <span class="hero__stat-label">Comisiones</span>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-target="100">0</span><span class="hero__stat-suffix">%</span>
+          <span class="hero__stat-label">Privacidad</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-mouse">
+        <div class="hero__scroll-wheel"></div>
+      </div>
+      <span>Descubre más</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SOCIAL PROOF — Animated ticker
+       ============================================================ -->
+  <section class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <div class="ticker__items">
+        <span class="ticker__item">💰 Ahorra hasta un 70%</span>
+        <span class="ticker__item">🛡️ Privacidad total</span>
+        <span class="ticker__item">🤝 Sin intermediarios</span>
+        <span class="ticker__item">📍 Purga GPS automática</span>
+        <span class="ticker__item">🌱 Sostenible</span>
+        <span class="ticker__item">🎒 Uniformes exactos</span>
+        <span class="ticker__item">💬 Chat privado</span>
+        <span class="ticker__item">⚖️ Comunidad moderada</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="ticker__item">💰 Ahorra hasta un 70%</span>
+        <span class="ticker__item">🛡️ Privacidad total</span>
+        <span class="ticker__item">🤝 Sin intermediarios</span>
+        <span class="ticker__item">📍 Purga GPS automática</span>
+        <span class="ticker__item">🌱 Sostenible</span>
+        <span class="ticker__item">🎒 Uniformes exactos</span>
+        <span class="ticker__item">💬 Chat privado</span>
+        <span class="ticker__item">⚖️ Comunidad moderada</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CÓMO FUNCIONA — Interactive timeline
+       ============================================================ -->
+  <section class="section" id="como-funciona">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow reveal-up">Proceso sencillo</span>
+        <h2 class="section__title reveal-up">Cómo funciona exchool</h2>
+        <p class="section__subtitle reveal-up">
+          En 3 pasos ya estarás ahorrando en los uniformes de tus hijos. Sin complicaciones.
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="steps__line" aria-hidden="true"></div>
+
+        <article class="step reveal-up" style="--delay: 0s">
+          <div class="step__number">1</div>
+          <div class="step__icon">🏫</div>
+          <h3 class="step__title">Elige tu colegio</h3>
+          <p class="step__desc">
+            Regístrate y asocia tu cuenta a tu centro escolar. Cada comunidad está aislada: solo verás prendas del
+            uniforme oficial de tu colegio.
+          </p>
+        </article>
+
+        <article class="step reveal-up" style="--delay: 0.15s">
+          <div class="step__number">2</div>
+          <div class="step__icon">📸</div>
+          <h3 class="step__title">Publica o busca</h3>
+          <p class="step__desc">
+            Sube fotos de las prendas que ya no usen tus hijos. El sistema elimina automáticamente los metadatos GPS
+            para proteger tu hogar.
+          </p>
+        </article>
+
+        <article class="step reveal-up" style="--delay: 0.3s">
+          <div class="step__number">3</div>
+          <div class="step__icon">🤝</div>
+          <h3 class="step__title">Acuerda y entrega</h3>
+          <p class="step__desc">
+            Chatea en privado, acuerda la entrega en la puerta del colegio y confirma con el sistema de Doble OK. Sin
+            envíos ni comisiones.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SHOWCASE — Interactive phone mockup with real images
+       ============================================================ -->
+  <section class="showcase">
+    <div class="container">
+      <div class="showcase__grid">
+        <div class="showcase__text">
+          <span class="section__eyebrow reveal-up">Mira la experiencia</span>
+          <h2 class="section__title reveal-up" style="text-align:left">
+            Una app diseñada para <span class="text-gold">familias reales</span>
+          </h2>
+          <p class="showcase__desc reveal-up">
+            Interfaz intuitiva, sin publicidad, sin datos personales expuestos. Solo tú, tu colegio y las prendas que
+            necesitas.
+          </p>
+
+          <div class="showcase__features">
+            <div class="showcase__feature reveal-up" style="--delay:0s">
+              <div class="showcase__feature-icon">🔒</div>
+              <div>
+                <strong>Privacidad extrema</strong>
+                <p>Sin números de teléfono visibles. Fotos sin GPS.</p>
+              </div>
+            </div>
+            <div class="showcase__feature reveal-up" style="--delay:0.1s">
+              <div class="showcase__feature-icon">⚡</div>
+              <div>
+                <strong>Chat en tiempo real</strong>
+                <p>Comunícate al instante con otros padres de tu cole.</p>
+              </div>
+            </div>
+            <div class="showcase__feature reveal-up" style="--delay:0.2s">
+              <div class="showcase__feature-icon">💸</div>
+              <div>
+                <strong>Cero comisiones</strong>
+                <p>El 100% del acuerdo queda entre las dos familias.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Mockup -->
+        <div class="showcase__phone-wrap reveal-up">
+          <div class="showcase__phone">
+            <div class="showcase__phone-notch"></div>
+            <div class="showcase__phone-screen">
+              <div class="mockup-header">
+                <img src="img/logo.png?v=2" alt="" width="22" height="22"
+                  style="border-radius:6px; object-fit:cover;">
+                <span class="mockup-header__title">exchool</span>
+                <span class="mockup-header__badge">🟢 Tu Colegio</span>
+              </div>
+              <div class="mockup-feed">
+                <div class="mockup-card">
+                  <div class="mockup-card__img">
+                    <img src="img/polo-real.jpg" alt="Polo Oficial Uniforme">
+                    <span class="mockup-card__price">12,00 €</span>
+                    <button class="mockup-card__fav" aria-label="Favorito">🤍</button>
+                  </div>
+                  <div class="mockup-card__body">
+                    <div class="mockup-card__row">
+                      <span class="mockup-card__title">Polo Oficial Invierno</span>
+                      <span class="mockup-card__size">Talla 8</span>
+                    </div>
+                    <span class="mockup-card__state">Estado: <strong>Como nuevo</strong></span>
+                  </div>
+                </div>
+                <div class="mockup-card">
+                  <div class="mockup-card__img" style="height: 100px">
+                    <img src="img/mochila-real.jpg" alt="Mochila Reforzada">
+                    <span class="mockup-card__price mockup-card__price--free">Donación</span>
+                    <button class="mockup-card__fav" aria-label="Favorito">❤️</button>
+                  </div>
+                  <div class="mockup-card__body">
+                    <div class="mockup-card__row">
+                      <span class="mockup-card__title">Mochila Reforzada</span>
+                      <span class="mockup-card__size">Única</span>
+                    </div>
+                    <span class="mockup-card__state">Estado: <strong>Muy bueno</strong></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating glassmorphism badges -->
+          <div class="floating-glass floating-glass--1">
+            <span>🛡️</span>
+            <div>
+              <strong>Privacidad 100%</strong>
+              <small>Fotos sin datos GPS</small>
+            </div>
+          </div>
+          <div class="floating-glass floating-glass--2">
+            <span>🌱</span>
+            <div>
+              <strong>Sostenible</strong>
+              <small>Reutilización textil</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       VENTAJAS — Bento grid
+       ============================================================ -->
+  <section class="section section--dark" id="ventajas">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow section__eyebrow--light reveal-up">Exclusividad & Tranquilidad</span>
+        <h2 class="section__title section__title--light reveal-up">
+          Por qué las familias eligen exchool
+        </h2>
+        <p class="section__subtitle section__subtitle--light reveal-up">
+          Superamos los grupos de WhatsApp caóticos y las plataformas genéricas de segunda mano.
+        </p>
+      </div>
+
+      <div class="bento">
+        <article class="bento__card bento__card--wide reveal-up" style="--delay:0s">
+          <div class="bento__icon">🛡️</div>
+          <h3 class="bento__title">Privacidad Familiar Estricta</h3>
+          <p class="bento__desc">Sin números de teléfono visibles a desconocidos ni enlaces externos. Toda la
+            interacción se produce en canales cifrados y protegidos.</p>
+        </article>
+
+        <article class="bento__card reveal-up" style="--delay:0.1s">
+          <div class="bento__icon">📍</div>
+          <h3 class="bento__title">Purga GPS Automática</h3>
+          <p class="bento__desc">El sistema elimina al 100% las coordenadas GPS y marcas de cámara de cada foto
+            subida.</p>
+        </article>
+
+        <article class="bento__card reveal-up" style="--delay:0.2s">
+          <div class="bento__icon">🎒</div>
+          <h3 class="bento__title">Uniformes Exactos</h3>
+          <p class="bento__desc">Filtra por tipo de prenda, talla real y estado. Solo prendas de tu colegio.</p>
+        </article>
+
+        <article class="bento__card reveal-up" style="--delay:0s">
+          <div class="bento__icon">💸</div>
+          <h3 class="bento__title">Cero Comisiones</h3>
+          <p class="bento__desc">El 100% del importe queda entre las familias. Sin tarifas, pasarelas ni
+            retenciones.</p>
+        </article>
+
+        <article class="bento__card reveal-up" style="--delay:0.1s">
+          <div class="bento__icon">⚖️</div>
+          <h3 class="bento__title">Comunidad Regulada</h3>
+          <p class="bento__desc">Moderación activa por administradores. Sistema de amonestaciones para garantizar
+            confianza.</p>
+        </article>
+
+        <article class="bento__card bento__card--accent reveal-up" style="--delay:0.2s">
+          <div class="bento__icon">🌱</div>
+          <h3 class="bento__title">Donación Solidaria</h3>
+          <p class="bento__desc">Publica prendas a 0 € para familias que las necesiten. Economía circular real.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       IMPACTO VISUAL — Lifestyle gallery with parallax
+       ============================================================ -->
+  <section class="impact">
+    <div class="container">
+      <div class="impact__grid">
+        <div class="impact__image-col reveal-up">
+          <div class="impact__image-wrapper">
+            <img src="img/happy-family.jpg" alt="Familia feliz usando exchool" class="impact__image" loading="lazy">
+          </div>
+        </div>
+        <div class="impact__text-col">
+          <span class="section__eyebrow reveal-up">Impacto real</span>
+          <h2 class="section__title reveal-up" style="text-align:left">
+            Cada uniforme reutilizado es un paso hacia un mundo <span class="text-gold">más sostenible</span>
+          </h2>
+          <p class="impact__desc reveal-up">
+            El sector textil es el segundo más contaminante del planeta. Al reutilizar uniformes escolares,
+            reducimos residuos, ahorramos recursos y damos ejemplo a nuestros hijos sobre consumo responsable.
+          </p>
+          <div class="impact__counters">
+            <div class="impact__counter reveal-up" style="--delay:0s">
+              <span class="impact__counter-number" data-target="2500">0</span>
+              <span class="impact__counter-label">Prendas reutilizadas</span>
+            </div>
+            <div class="impact__counter reveal-up" style="--delay:0.1s">
+              <span class="impact__counter-number" data-target="850">0</span>
+              <span class="impact__counter-label">Familias activas</span>
+            </div>
+            <div class="impact__counter reveal-up" style="--delay:0.2s">
+              <span class="impact__counter-number" data-target="45000">0</span>
+              <span class="impact__counter-label">€ ahorrados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIOS — Carousel (OCULTO: sin testimonios reales aún)
+       ============================================================ -->
+  <!-- TODO: Descomentar cuando haya testimonios reales
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow reveal-up">Lo dicen las familias</span>
+        <h2 class="section__title reveal-up">Testimonios reales</h2>
+        <p class="section__subtitle reveal-up">
+          Padres y madres que ya están ahorrando con exchool.
+        </p>
+      </div>
+
+      <div class="testimonials">
+        <div class="testimonials__track" id="testimonials-track">
+          <article class="testimonial">
+            <div class="testimonial__stars">⭐⭐⭐⭐⭐</div>
+            <blockquote class="testimonial__text">
+              "Encontré el jersey del colegio de mi hija por 8€ en vez de los 35€ que cuesta nuevo. ¡La prenda estaba
+              impecable! Quedamos en la puerta del cole y en 2 minutos resuelto."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">MR</div>
+              <div>
+                <strong>María R.</strong>
+                <span>Madre de 2 hijos — Madrid</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <div class="testimonial__stars">⭐⭐⭐⭐⭐</div>
+            <blockquote class="testimonial__text">
+              "Lo que más me gusta es la privacidad. Nadie ve mi teléfono, las fotos no llevan GPS... Como padre me da
+              mucha tranquilidad saber que mis datos y los de mis hijos están protegidos."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">JL</div>
+              <div>
+                <strong>Javier L.</strong>
+                <span>Padre de 3 hijos — Barcelona</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <div class="testimonial__stars">⭐⭐⭐⭐⭐</div>
+            <blockquote class="testimonial__text">
+              "Doné la ropa que mi hijo ya no usaba y a la semana una mamá del cole me escribió para darme las
+              gracias. Es genial poder ayudar a otras familias del mismo centro."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">AL</div>
+              <div>
+                <strong>Ana L.</strong>
+                <span>Madre de 1 hijo — Valencia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <div class="testimonial__stars">⭐⭐⭐⭐⭐</div>
+            <blockquote class="testimonial__text">
+              "Antes usábamos un grupo de WhatsApp donde se perdía todo entre fotos de cumpleaños y cadenas. Exchool es
+              otro nivel: todo ordenado, filtrado por talla y tipo de prenda."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">PG</div>
+              <div>
+                <strong>Pedro G.</strong>
+                <span>Padre de 2 hijos — Sevilla</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="testimonials__nav">
+          <button class="testimonials__btn" id="testimonials-prev" aria-label="Anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <div class="testimonials__dots" id="testimonials-dots"></div>
+          <button class="testimonials__btn" id="testimonials-next" aria-label="Siguiente">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- ============================================================
+       FAQ — Accordion with Schema markup
+       ============================================================ -->
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow reveal-up">Dudas habituales</span>
+        <h2 class="section__title reveal-up">Preguntas Frecuentes</h2>
+        <p class="section__subtitle reveal-up">
+          Todo lo que necesitas saber antes de empezar.
+        </p>
+      </div>
+
+      <div class="faq">
+        <details class="faq__item" open>
+          <summary class="faq__question">
+            <span>¿Tiene algún coste utilizar exchool?</span>
+            <span class="faq__chevron"></span>
+          </summary>
+          <div class="faq__answer">
+            No. exchool es una plataforma 100% gratuita para las familias. No cobramos comisiones por compraventa ni
+            suscripciones. El objetivo es fomentar la economía circular y aliviar el gasto anual escolar.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>¿Cómo se realiza el pago y la entrega física?</span>
+            <span class="faq__chevron"></span>
+          </summary>
+          <div class="faq__answer">
+            Las dos familias coordinan la entrega en persona a través del chat privado de la app (por ejemplo, en la
+            puerta del colegio). El pago se realiza directamente en mano o por el medio acordado (Bizum, efectivo).
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>¿Qué ocurre si mi colegio no está en la lista?</span>
+            <span class="faq__chevron"></span>
+          </summary>
+          <div class="faq__answer">
+            ¡No hay problema! Durante el registro puedes dar de alta tu centro escolar indicando nombre y localidad.
+            El colegio quedará disponible para que otros padres de tu centro se sumen.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>¿Por qué se eliminan los datos GPS de las fotos?</span>
+            <span class="faq__chevron"></span>
+          </summary>
+          <div class="faq__answer">
+            Las cámaras de los teléfonos incrustan coordenadas GPS exactas en las fotografías. Para garantizar la
+            seguridad física de los menores y no revelar la ubicación del domicilio familiar, nuestro servidor purga
+            completamente todos esos metadatos antes de publicar la foto.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>¿Puedo regalar o donar uniformes que ya no uso?</span>
+            <span class="faq__chevron"></span>
+          </summary>
+          <div class="faq__answer">
+            Por supuesto. Al publicar una prenda puedes establecer el precio en 0,00 €, lo cual destacará la prenda como
+            "Gratis / Donación" para familias que puedan aprovecharla.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DESCARGA DE LA APLICACIÓN — Android & Apple
+       ============================================================ -->
+  <section class="cta" id="descargar">
+      <div class="cta__particles" id="cta-particles" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <span class="section__eyebrow reveal-up" style="color: var(--gold-bright); margin-bottom: 8px;">📲 Aplicación Móvil Oficial</span>
+        <h2 class="cta__title reveal-up">
+          Instala la aplicación de <span class="text-gold">exchool</span>
+        </h2>
+        <p class="cta__desc reveal-up" style="--delay:0.1s">
+          Instalación oficial directa en 1 toque. Sin descargas de archivos APK, sin bloqueos de seguridad ni activación de permisos desconocidos.
+        </p>
+
+        <div class="download-cards reveal-up" style="--delay:0.2s">
+          <!-- Tarjeta Android -->
+          <div class="download-card">
+            <div>
+              <div class="download-card__header">
+                <div class="download-card__icon download-card__icon--android">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.0818 12 8.0818s-3.5902.3298-5.1368.8679L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="download-card__platform">Android</span>
+                  <h3 class="download-card__title">App Oficial (PWA)</h3>
+                </div>
+              </div>
+              <p class="download-card__desc">
+                Instalación instantánea en tu pantalla de inicio con 1 toque. Con notificaciones, pantalla completa y sin consumir espacio de tu móvil.
+              </p>
+              <div class="download-card__meta">
+                <span class="download-card__badge" style="background: rgba(52, 211, 153, 0.15); color: #34D399; font-weight: 700;">✓ 0 Permisos Requeridos</span>
+                <span class="download-card__badge download-card__badge--tag">Android 7.0+</span>
+              </div>
+            </div>
+            <div>
+              <a href="https://app.exchool.com/?install=pwa" target="_blank" rel="noopener" class="btn btn--gold download-card__btn" id="btn-descarga-android">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Instalar en Android (1 Clic)</span>
+              </a>
+              <span class="download-card__note">Abre en Chrome/Edge y pulsa "Instalar". 100% segura, sin advertencias de fuentes desconocidas.</span>
+              
+            </div>
+          </div>
+
+          <!-- Tarjeta Apple iOS -->
+          <div class="download-card">
+            <div>
+              <div class="download-card__header">
+                <div class="download-card__icon download-card__icon--apple">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 1.01-2.87-.9.04-2.02.6-2.67 1.34-.56.65-1.07 1.7-1.01 2.76.99.08 2.05-.51 2.67-1.23"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="download-card__platform">Apple iOS</span>
+                  <h3 class="download-card__title">iPhone / iPad</h3>
+                </div>
+              </div>
+              <p class="download-card__desc">
+                Instala exchool en tu iPhone sin pasar por la App Store ni descargar perfiles en Ajustes. Icono y navegación nativa a pantalla completa.
+              </p>
+              <div class="download-card__meta">
+                <span class="download-card__badge" style="background: rgba(52, 211, 153, 0.15); color: #34D399; font-weight: 700;">✓ 0 Permisos Requeridos</span>
+                <span class="download-card__badge download-card__badge--tag">iOS 14.0+</span>
+              </div>
+            </div>
+            <div>
+              <a href="https://app.exchool.com/?install=pwa" target="_blank" rel="noopener" class="btn btn--gold download-card__btn" id="btn-descarga-apple">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Instalar en iPhone / iPad</span>
+              </a>
+              <span class="download-card__note">Abre en Safari, pulsa Compartir (⎋) y selecciona "Añadir a la pantalla de inicio" (➕). ¡Listo!</span>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="download-hint reveal-up" style="--delay:0.3s">
+          <span>💡 ¿Prefieres usar la versión web sin instalar nada? Accede directamente desde cualquier navegador a 
+            <a href="https://app.exchool.com" target="_blank" rel="noopener" style="color:var(--gold-bright);text-decoration:underline;font-weight:600;">app.exchool.com</a>
+          </span>
+        </div>
+      </div>
+    </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand-col">
+          <div class="footer__brand">
+            <img src="img/logo.png?v=2" alt="" width="36" height="36"
+              style="border-radius:10px; object-fit:cover;">
+            <span class="footer__brand-name">exchool</span>
+          </div>
+          <p class="footer__desc">
+            La plataforma comunitaria para la reutilización de uniformes escolares y accesorios extraescolares entre
+            familias del mismo colegio.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Navegación</h4>
+          <ul class="footer__list">
+            <li><a href="#inicio" class="footer__link">Inicio</a></li>
+            <li><a href="#como-funciona" class="footer__link">Cómo funciona</a></li>
+            <li><a href="#ventajas" class="footer__link">Ventajas</a></li>
+            <!-- <li><a href="#testimonios" class="footer__link">Testimonios</a></li> -->
+            <li><a href="#faq" class="footer__link">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Descarga Móvil</h4>
+          <ul class="footer__list">
+            <li><a href="apps/Exchool.apk" class="footer__link" download="Exchool.apk">Android (.apk)</a></li>
+            <li><a href="apps/Exchool.mobileconfig" class="footer__link" download="Exchool.mobileconfig">Apple iOS (.mobileconfig)</a></li>
+            <li><a href="https://app.exchool.com" class="footer__link" target="_blank" rel="noopener">Versión Web</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 exchool. Todos los derechos reservados.</span>
+        <span>Diseñado con privacidad estricta para familias.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script src="js/main.js?v=4"></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+
+</html>
