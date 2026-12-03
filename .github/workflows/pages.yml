@@ -1,0 +1,64 @@
+name: Publicar web Exchool
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: exchool-publicacion
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Obtener la versión elegida de main
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verificar y preparar la web
+        run: |
+          set -euo pipefail
+          python3 _qa/validate.py
+          if [[ -f _qa/legal.py ]]; then
+            python3 _qa/legal.py
+          fi
+          mkdir _publicar
+          cp -- index.html robots.txt sitemap.xml _publicar/
+          cp -R -- css fonts img js _publicar/
+          for route in privacidad terminos contacto; do
+            if [[ -f "$route/index.html" ]]; then
+              mkdir "_publicar/$route"
+              cp -- "$route/index.html" "_publicar/$route/index.html"
+            fi
+          done
+          if [[ -n "$(find _publicar -type l -print -quit)" ]]; then
+            echo "::error::El paquete contiene enlaces simbólicos."
+            exit 1
+          fi
+          if grep -RqiE --include='*.html' 'data-release-blocker|POR CONFIRMAR|pendiente de validación|qa-contact@example\.com' _publicar; then
+            echo "::error::Todavía hay contenido provisional. No se publicará."
+            exit 1
+          fi
+      - name: Subir solo los archivos de la web
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: _publicar
+
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
