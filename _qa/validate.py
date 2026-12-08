@@ -7,6 +7,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = "https://www.exchool.com/"
 APP = "https://app.exchool.com/"
+DEMO = f"{APP}#btn-landing-demo"
 
 
 class Page(HTMLParser):
@@ -28,7 +29,9 @@ assert [a.get("href") for t, a in page.tags if t == "link" and a.get("rel") == "
 assert any(t == "meta" and a.get("name") == "description" and a.get("content") for t, a in page.tags), "Meta description"
 assert any(t == "meta" and a.get("property") == "og:url" and a.get("content") == CANONICAL for t, a in page.tags), "Social URL"
 assert any(t == "meta" and a.get("http-equiv") == "Content-Security-Policy" and "'unsafe-inline'" not in a["content"] for t, a in page.tags), "CSP"
-assert sum(t == "a" and a.get("href") == APP for t, a in page.tags) == 3, "PWA destinations"
+assert [
+    a["href"] for t, a in page.tags if t == "a" and urlsplit(a.get("href", "")).netloc == urlsplit(APP).netloc
+] == [DEMO, DEMO, APP], "PWA and demo destinations"
 assert not any("data-pending" in a for _, a in page.tags), "Placeholder links"
 assert not any(t == "style" or (t == "script" and not a.get("src")) or any(k.lower().startswith("on") for k in a) for t, a in page.tags), "Unexpected inline code"
 
