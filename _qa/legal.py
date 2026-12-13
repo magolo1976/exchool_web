@@ -76,6 +76,8 @@ for termino in ("cuenta", "chat", "fotos", "menores"):
     assert termino in privacidad, f"Privacidad sin {termino}"
 assert "titular de exchool" not in privacidad and "nif a petición" not in privacidad
 assert "solicítalo" not in privacidad, "No se deben pedir los datos del responsable"
+assert "plazo máximo de 30 días" in privacidad, "Plazo de respuesta a derechos"
+assert "www.aepd.es" in privacidad, "Enlace a la AEPD"
 
 terminos = pages["terminos"].body().lower()
 for termino in ("72", "bizum", "comisiones", "cancelar", "colegio"):
