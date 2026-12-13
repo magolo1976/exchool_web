@@ -7,7 +7,9 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = "https://www.exchool.com/"
 APP = "https://app.exchool.com/"
-DEMO = f"{APP}#btn-landing-demo"
+DEMO = f"{APP}?demo=1"
+REGISTRO = f"{APP}?modo=registro"
+LOGIN = f"{APP}?modo=login"
 
 
 class Page(HTMLParser):
@@ -29,11 +31,23 @@ assert [a.get("href") for t, a in page.tags if t == "link" and a.get("rel") == "
 assert any(t == "meta" and a.get("name") == "description" and a.get("content") for t, a in page.tags), "Meta description"
 assert any(t == "meta" and a.get("property") == "og:url" and a.get("content") == CANONICAL for t, a in page.tags), "Social URL"
 assert any(t == "meta" and a.get("http-equiv") == "Content-Security-Policy" and "'unsafe-inline'" not in a["content"] for t, a in page.tags), "CSP"
-assert [
+app_links = [
     a["href"] for t, a in page.tags if t == "a" and urlsplit(a.get("href", "")).netloc == urlsplit(APP).netloc
-] == [DEMO, DEMO, APP], "PWA and demo destinations"
+]
+assert DEMO in app_links, "Demo destination"
+assert REGISTRO in app_links, "Registration destination"
+assert LOGIN in app_links, "Login destination"
+assert APP in app_links, "PWA destination"
+assert set(app_links) <= {APP, DEMO, REGISTRO, LOGIN}, "Unexpected app destination"
 assert not any("data-pending" in a for _, a in page.tags), "Placeholder links"
 assert not any(t == "style" or (t == "script" and not a.get("src")) or any(k.lower().startswith("on") for k in a) for t, a in page.tags), "Unexpected inline code"
+
+html = (ROOT / "index.html").read_text(encoding="utf-8").lower()
+assert "/privacidad/" in html and "/terminos/" in html, "Legal footer links"
+assert "solo verás la ropa de tu colegio" in html, "Trust message"
+assert "pago en mano" in html and "bizum" in html and "sin comisiones" in html, "Payment explanation"
+assert "72" in html and "doble ok" in html, "Double confirmation"
+assert "titular de exchool" not in html and "nif a petición" not in html, "No placeholder identity"
 
 for tag, attrs in page.tags:
     if tag == "a" and attrs.get("href", "").startswith("#"):
